@@ -6,6 +6,14 @@ Check out our [official iOS documentation](https://docs.authsignal.com/sdks/clie
 
 ## Installation
 
+#### Cocoapods
+
+Add Authsignal to your Podfile:
+
+```rb
+pod 'Authsignal', '~> 2.14.1'
+```
+
 #### Swift Package Manager
 
 Add authsignal-ios to the dependencies value of your Package.swift.
@@ -14,16 +22,6 @@ Add authsignal-ios to the dependencies value of your Package.swift.
 dependencies: [
     .package(url: "https://github.com/authsignal/authsignal-ios.git", from: "2.14.1")
 ]
-```
-
-Or in Xcode, go to File > Add Package Dependencies and enter `https://github.com/authsignal/authsignal-ios.git`.
-
-#### CocoaPods
-
-CocoaPods trunk is read-only from December 2, 2026, so 2.14.1 is the last version published there. To get newer versions with CocoaPods, install the pod from this repository, replacing the tag with the [latest release](https://github.com/authsignal/authsignal-ios/releases):
-
-```rb
-pod 'Authsignal', :git => 'https://github.com/authsignal/authsignal-ios.git', :tag => 'v2.14.1'
 ```
 
 ## Initialization
